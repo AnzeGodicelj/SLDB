@@ -1,89 +1,98 @@
 ﻿code,source,link,file
-A01,"QURE release, 17 Jun 2026: FDA accepts Phase I/II as BLA basis",https://finviz.com/news/362271/uniqure-announces-plan-for-bla-submission-for-amt-130-in-huntingtons-disease,screenshots/A01.jpg
-A02,"CAPR release, 20 Nov 2026: second refusal",https://finviz.com/news/425921/capricor-therapeutics-provides-regulatory-update-on-deramiocel-bla-for-duchenne-muscular-dystrophy,screenshots/A02.jpg
-A03,"FDA release, Sept 2026: Fayuvi approved on a single-arm study",https://www.fda.gov/news-events/press-announcements/fda-approves-first-gene-therapy-pediatric-patients-sanfilippo-syndrome-type,screenshots/A03.jpg
+T04,"SLDB CEO, Jefferies: functional endpoints",https://stockanalysis.com/stocks/sldb/transcripts/801019-jefferies-global-healthcare-conference/,screenshots/T04.jpg
+E04,"FDA Summary Basis, Jun 2023: advisory vote 8–6",https://www.fda.gov/media/169746/download,screenshots/E04.jpg
+R02,"RGNX release, 14 May 2026: one-year function, n=9",https://www.sec.gov/Archives/edgar/data/1590877/000119312526222768/rgnx-ex99_2.htm,screenshots/R02.jpg
+R10,"RGNX topline deck: function, age 8+",https://ir.regenxbio.com/static-files/b554d29e-1bb8-40f1-ba4c-e1494d5172f1,screenshots/R10.jpg
+G02,"Guggenheim SRPT note, 27 Apr 2023: external-control assumptions (table excerpt)",https://research.alpha-sense.com/,screenshots/G02.jpg
+E05,EMBARK one-year result,https://pmc.ncbi.nlm.nih.gov/articles/PMC11750718/,screenshots/E05.jpg
+S02,"SLDB 8-K, 11 Mar 2026: cardiac wording and AA meeting timing",https://www.sec.gov/Archives/edgar/data/1707502/000119312526102489/sldb-20260311.htm,screenshots/S02.jpg
+R03,"RGNX release, 14 May 2026: expression against NSAA change",https://www.sec.gov/Archives/edgar/data/1590877/000119312526222768/rgnx-ex99_2.htm,screenshots/R03.jpg
+R04,"RGNX release, 14 May 2026: FDA recommended a randomized trial, external controls may be adequate",https://www.sec.gov/Archives/edgar/data/1590877/000119312526222768/rgnx-ex99_2.htm,screenshots/R04.jpg
+T05,"SLDB CEO, Jefferies: what FDA wants, in his account",https://stockanalysis.com/stocks/sldb/transcripts/801019-jefferies-global-healthcare-conference/,screenshots/T05.jpg
+P07,"FDA DMD guidance: effort, coaching and blinding",https://www.fda.gov/media/92233/download,screenshots/P07.jpg
+R09,"RGNX topline deck: safety, n=31",https://ir.regenxbio.com/static-files/b554d29e-1bb8-40f1-ba4c-e1494d5172f1,screenshots/R09.jpg
+S05,"SLDB 8-K, 18 Feb 2025: first three participants",https://www.sec.gov/Archives/edgar/data/1707502/000119312525028123/d913726d8k.htm,screenshots/S05.jpg
+N01,PolarisDMD placebo arm: NSAA change by age,https://pmc.ncbi.nlm.nih.gov/articles/PMC8543277/,screenshots/N01.jpg
+N02,China natural history: NSAA change by age,https://pmc.ncbi.nlm.nih.gov/articles/PMC10711157/,screenshots/N02.jpg
+S01,"SLDB 8-K, 11 Mar 2026: Day 90 and Day 360 biopsy table",https://www.sec.gov/Archives/edgar/data/1707502/000119312526102489/sldb-20260311.htm,screenshots/S01.jpg
+S23,SLDB ICNMD poster 2026: expression and vector copies,https://www.solidbio.com/wp-content/uploads/ICNMD_BC_June2026.pdf,screenshots/S23.jpg
+R08,"RGNX topline deck: expression, vector copies, fibres by age",https://ir.regenxbio.com/static-files/b554d29e-1bb8-40f1-ba4c-e1494d5172f1,screenshots/R08.jpg
+R01,"RGNX release, 14 May 2026: primary endpoint and SAEs",https://www.sec.gov/Archives/edgar/data/1590877/000119312526222768/rgnx-ex99_2.htm,screenshots/R01.jpg
 E01,"FDA review of Elevidys, Jun 2024: expression",https://www.fda.gov/media/179486/download,screenshots/E01.jpg
 E02,"FDA review of Elevidys, Jun 2024: vector copies",https://www.fda.gov/media/179486/download,screenshots/E02.jpg
-E03,"FDA Summary Basis, Jun 2023: review team overruled",https://www.fda.gov/media/169746/download,screenshots/E03.jpg
-E04,"FDA Summary Basis, Jun 2023: advisory vote 8–6",https://www.fda.gov/media/169746/download,screenshots/E04.jpg
-E05,EMBARK one-year result,https://pmc.ncbi.nlm.nih.gov/articles/PMC11750718/,screenshots/E05.jpg
-E06,EMBARK treatment-related SAEs,https://pmc.ncbi.nlm.nih.gov/articles/PMC11750718/,screenshots/E06.jpg
-E07,EMBARK three-year NSAA against external control,https://pmc.ncbi.nlm.nih.gov/articles/PMC13782280/,screenshots/E07.jpg
-E08,EMBARK three-year LVEF,https://pmc.ncbi.nlm.nih.gov/articles/PMC13782280/,screenshots/E08.jpg
+S03,"SLDB 8-K, 3 Nov 2025: Day 90 biopsies, n=10",https://www.sec.gov/Archives/edgar/data/1707502/000119312525262795/d87050d8k.htm,screenshots/S03.jpg
+R13,"RGNX release, 11 Jan 2026: NSAA against cTAP, n=4 (text recoloured for legibility)",https://finviz.com/news/272975/regenxbio-highlights-key-2026-catalysts-and-announces-positive-long-term-functional-outcomes-in-lead-duchenne-gene-therapy-program,screenshots/R13.jpg
+R11,"RGNX MDA deck, Mar 2026: Phase I/II function, n=7",https://www.regenxbio.com/getmedia/434145ae-97f4-4919-a0e6-589c57430f78/MDA-2026-Tesi-Rocha-RGX-202-Oral-Presentation_vF.pdf?ext=.pdf,screenshots/R11.jpg
+E13,ENDEAVOR abstract: one-year NSAA against external control,https://pubmed.ncbi.nlm.nih.gov/37539981/,screenshots/E13.jpg
 E09,Elevidys Study 102: overall NSAA,https://pmc.ncbi.nlm.nih.gov/articles/PMC10366687/,screenshots/E09.jpg
+N03,NSAA minimal clinically important difference,https://pmc.ncbi.nlm.nih.gov/articles/PMC10132589/,screenshots/N03.jpg
 E10,Elevidys Study 102: by age group,https://pmc.ncbi.nlm.nih.gov/articles/PMC10366687/,screenshots/E10.jpg
+E07,EMBARK three-year NSAA against external control,https://pmc.ncbi.nlm.nih.gov/articles/PMC13782280/,screenshots/E07.jpg
+S22,SLDB ICNMD poster 2026: LVEF over time,https://www.solidbio.com/wp-content/uploads/ICNMD_BC_June2026.pdf,screenshots/S22.jpg
+S04,"SLDB 8-K, 3 Nov 2025: LVEF chart and troponin I",https://www.sec.gov/Archives/edgar/data/1707502/000119312525262795/d87050d8k.htm,screenshots/S04.jpg
+R12,"RGNX MDA deck, Mar 2026: cardiac MRI, n=7",https://www.regenxbio.com/getmedia/434145ae-97f4-4919-a0e6-589c57430f78/MDA-2026-Tesi-Rocha-RGX-202-Oral-Presentation_vF.pdf?ext=.pdf,screenshots/R12.jpg
+E08,EMBARK three-year LVEF,https://pmc.ncbi.nlm.nih.gov/articles/PMC13782280/,screenshots/E08.jpg
+P04,FDA DMD guidance: randomized trials and external controls,https://www.fda.gov/media/92233/download,screenshots/P04.jpg
+S24,"SLDB ICNMD poster 2026: enrolment and safety, n=50",https://www.solidbio.com/wp-content/uploads/ICNMD_BC_June2026.pdf,screenshots/S24.jpg
+S08,"SLDB Q3 2026 10-Q: 53 dosed, two treatment-related SAEs",https://www.sec.gov/Archives/edgar/data/1707502/000119312526447178/sldb-20260930.htm,screenshots/S08.jpg
+E06,EMBARK treatment-related SAEs,https://pmc.ncbi.nlm.nih.gov/articles/PMC11750718/,screenshots/E06.jpg
 E11,Elevidys pooled cardiac safety,https://pmc.ncbi.nlm.nih.gov/articles/PMC13542014/,screenshots/E11.jpg
 E12,"FDA release, 14 Nov 2025: Elevidys boxed warning",https://www.fda.gov/news-events/press-announcements/fda-approves-new-safety-warning-and-revised-indication-limits-use-elevidys-following-reports-fatal,screenshots/E12.jpg
-E13,ENDEAVOR abstract: one-year NSAA against external control,https://pubmed.ncbi.nlm.nih.gov/37539981/,screenshots/E13.jpg
-F01,"DYN pricing, Dec 2025",https://www.sec.gov/Archives/edgar/data/1818794/000119312525314249/d76666dex991.htm,screenshots/F01.jpg
-F02,"CAPR pricing, Dec 2025",https://www.sec.gov/Archives/edgar/data/1133869/000110465925118934/capr-20251205xex99d1.htm,screenshots/F02.jpg
-F03,"TSHA pricing, Jun 2026",https://www.sec.gov/Archives/edgar/data/0001806310/000119312526282855/d121397dex992.htm,screenshots/F03.jpg
-F04,"TSHA pricing, May 2025",https://www.sec.gov/Archives/edgar/data/1806310/000119312525130709/d948981dex993.htm,screenshots/F04.jpg
-F05,"RGNX offering, Jul 2026",https://www.sec.gov/Archives/edgar/data/1590877/000119312526308342/d40931d8k.htm,screenshots/F05.jpg
-F06,"QURE pricing, Jun 2026",https://uniqure.gcs-web.com/node/12871,screenshots/F06.jpg
-F07,"QURE pricing, Sept 2025",https://uniqure.gcs-web.com/node/12301,screenshots/F07.jpg
-G01,"Guggenheim SRPT note, 30 Oct 2023 (excerpt)",https://research.alpha-sense.com/,screenshots/G01.jpg
-G02,"Guggenheim SRPT note, 27 Apr 2023: external-control assumptions (table excerpt)",https://research.alpha-sense.com/,screenshots/G02.jpg
-G03,"Guggenheim SRPT note, 12 Oct 2023: EMBARK scenarios (table excerpt)",https://research.alpha-sense.com/,screenshots/G03.jpg
+T03,"SLDB CEO, Jefferies: three scenarios",https://stockanalysis.com/stocks/sldb/transcripts/801019-jefferies-global-healthcare-conference/,screenshots/T03.jpg
+T01,"SLDB CEO, Jefferies, 16 Nov 2026: 53 for safety, about 12 with one-year function",https://stockanalysis.com/stocks/sldb/transcripts/801019-jefferies-global-healthcare-conference/,screenshots/T01.jpg
+T02,"SLDB CEO, Jefferies: about 30 at one year by year-end; data cut 5–6 months earlier",https://stockanalysis.com/stocks/sldb/transcripts/801019-jefferies-global-healthcare-conference/,screenshots/T02.jpg
+R06,RGNX Q3 2026 10-Q: planned BLA contents,https://www.sec.gov/Archives/edgar/data/1590877/000119312526448581/rgnx-20260930.htm,screenshots/R06.jpg
+S14,SLDB Q3 2026 10-Q: risk factor on single-arm trials,https://www.sec.gov/Archives/edgar/data/1707502/000119312526447178/sldb-20260930.htm,screenshots/S14.jpg
+A01,"QURE release, 17 Jun 2026: FDA accepts Phase I/II as BLA basis",https://finviz.com/news/362271/uniqure-announces-plan-for-bla-submission-for-amt-130-in-huntingtons-disease,screenshots/A01.jpg
+A03,"FDA release, Sept 2026: Fayuvi approved on a single-arm study",https://www.fda.gov/news-events/press-announcements/fda-approves-first-gene-therapy-pediatric-patients-sanfilippo-syndrome-type,screenshots/A03.jpg
+T06,"SLDB CEO, Jefferies: process runs done, filing by mid-2027 if all goes well",https://stockanalysis.com/stocks/sldb/transcripts/801019-jefferies-global-healthcare-conference/,screenshots/T06.jpg
+T07,"SLDB CEO, Jefferies: Phase 3 enrolment time",https://stockanalysis.com/stocks/sldb/transcripts/801019-jefferies-global-healthcare-conference/,screenshots/T07.jpg
+S21,SLDB Q3 2026 10-Q: potency assay and process batches,https://www.sec.gov/Archives/edgar/data/1707502/000119312526447178/sldb-20260930.htm,screenshots/S21.jpg
 G04,"Guggenheim SLDB note, 4 Nov 2026: probability of success (excerpt)",https://research.alpha-sense.com/,screenshots/G04.jpg
-G05,"Guggenheim SLDB note, 7 Aug 2026: additional patients (excerpt)",https://research.alpha-sense.com/,screenshots/G05.jpg
+R07,RGNX Q3 2026 10-Q: RGX-121 history,https://www.sec.gov/Archives/edgar/data/1590877/000119312526448581/rgnx-20260930.htm,screenshots/R07.jpg
+A02,"CAPR release, 20 Nov 2026: second refusal",https://finviz.com/news/425921/capricor-therapeutics-provides-regulatory-update-on-deramiocel-bla-for-duchenne-muscular-dystrophy,screenshots/A02.jpg
+R05,RGNX Q3 2026 release: BLA in Q1 2027,https://www.sec.gov/Archives/edgar/data/1590877/000119312526448559/rgnx-ex99_1.htm,screenshots/R05.jpg
+S16,"SLDB 8-K, 18 Feb 2025: 7th participant dosed; mid-2025 FDA request",https://www.sec.gov/Archives/edgar/data/1707502/000119312525028123/d913726d8k.htm,screenshots/S16.jpg
+S17,"SLDB 8-K, 3 Nov 2025: 23 dosed",https://www.sec.gov/Archives/edgar/data/1707502/000119312525262795/d87050d8k.htm,screenshots/S17.jpg
+S20,"SLDB release, 13 Jan 2026: 33 dosed",https://investors.solidbio.com/news-releases/news-release-details/solid-biosciences-provides-2026-outlook-underscoring,screenshots/S20.jpg
+S19,"SLDB 8-K, 11 Mar 2026: 40 dosed",https://www.sec.gov/Archives/edgar/data/1707502/000119312526102489/sldb-20260311.htm,screenshots/S19.jpg
+S18,SLDB Q1 2026 10-Q: 47 dosed,https://www.sec.gov/Archives/edgar/data/1707502/000119312526219337/sldb-20260331.htm,screenshots/S18.jpg
+T09,"SLDB CEO, Cantor, Sept 2026: “very early January”",https://stockanalysis.com/stocks/sldb/transcripts/744859-12th-annual-cantor-fitzgerald-global-healthcare-conference/,screenshots/T09.jpg
+S07,SLDB Q3 2026 10-Q: Type C meeting and update after minutes,https://www.sec.gov/Archives/edgar/data/1707502/000119312526447178/sldb-20260930.htm,screenshots/S07.jpg
+P03,FDA PDUFA VII letter: minutes within 30 days,https://www.fda.gov/media/151712/download,screenshots/P03.jpg
+P02,FDA PDUFA VII letter: preliminary responses,https://www.fda.gov/media/151712/download,screenshots/P02.jpg
+E14,"FDA Summary Basis, Jun 2023: 85 in the safety database",https://www.fda.gov/media/169746/download,screenshots/E14.jpg
+E15,"FDA Summary Basis, Jun 2023: Study 102, 20 against 21",https://www.fda.gov/media/169746/download,screenshots/E15.jpg
+E16,"SRPT briefing document, May 2023 advisory meeting: EMBARK enrolment",https://www.fda.gov/media/168022/download,screenshots/E16.jpg
+S25,ClinicalTrials.gov NCT07160634: IMPACT target of 80 and start date,https://clinicaltrials.gov/study/NCT07160634,screenshots/S25.jpg
+E17,"SRPT approval release, 22 Jun 2023: EMBARK, two excerpts",https://investorrelations.sarepta.com/node/22736,screenshots/E17.jpg
+P05,"FDA draft guidance, Jan 2025: confirmatory trial “underway”",https://www.fda.gov/media/184831/download,screenshots/P05.jpg
+T10,"SLDB CEO, Jefferies, 16 Nov 2026: two countries, and dosing count not disclosed",https://stockanalysis.com/stocks/sldb/transcripts/801019-jefferies-global-healthcare-conference/,screenshots/T10.jpg
+S27,"SLDB release, 7 May 2026: first boy dosed in IMPACT",https://investors.solidbio.com/node/12271,screenshots/S27.jpg
+S28,"ClinicalTrials.gov NCT07160634: record history, dates of site updates",https://clinicaltrials.gov/study/NCT07160634?tab=history,screenshots/S28.jpg
+S26,ClinicalTrials.gov NCT07160634: IMPACT site status (contact details removed),https://clinicaltrials.gov/study/NCT07160634,screenshots/S26.jpg
+G03,"Guggenheim SRPT note, 12 Oct 2023: EMBARK scenarios (table excerpt)",https://research.alpha-sense.com/,screenshots/G03.jpg
 G06,"Guggenheim SRPT note, 27 Apr 2023: base-case probability (excerpt)",https://research.alpha-sense.com/,screenshots/G06.jpg
+G01,"Guggenheim SRPT note, 30 Oct 2023 (excerpt)",https://research.alpha-sense.com/,screenshots/G01.jpg
+E03,"FDA Summary Basis, Jun 2023: review team overruled",https://www.fda.gov/media/169746/download,screenshots/E03.jpg
+S10,SLDB Q3 2026 10-Q: cash and runway,https://www.sec.gov/Archives/edgar/data/1707502/000119312526447178/sldb-20260930.htm,screenshots/S10.jpg
+S13,SLDB Q3 2026 10-Q: statement of operations,https://www.sec.gov/Archives/edgar/data/1707502/000119312526447178/sldb-20260930.htm,screenshots/S13.jpg
+S09,"SLDB Q3 2026 10-Q: ATM use and capacity, Feb 2025 offering",https://www.sec.gov/Archives/edgar/data/1707502/000119312526447178/sldb-20260930.htm,screenshots/S09.jpg
+S12,SLDB Q3 2026 10-Q: shares outstanding,https://www.sec.gov/Archives/edgar/data/1707502/000119312526447178/sldb-20260930.htm,screenshots/S12.jpg
+S11,SLDB Q3 2026 10-Q: pre-funded warrants,https://www.sec.gov/Archives/edgar/data/1707502/000119312526447178/sldb-20260930.htm,screenshots/S11.jpg
+S15,"SLDB 8-K, 6 Mar 2026: private placement",https://www.sec.gov/Archives/edgar/data/1707502/000119312526096709/d81855d8k.htm,screenshots/S15.jpg
 M01,"AlphaSense: SLDB previous close, 28 Dec 2026",https://research.alpha-sense.com/,screenshots/M01.jpg
 M02,AlphaSense: SLDB and SRPT market value; SLDB consensus EBIT,https://research.alpha-sense.com/,screenshots/M02.jpg
 M03,AlphaSense: RGNX market and enterprise value,https://research.alpha-sense.com/,screenshots/M03.jpg
+F04,"TSHA pricing, May 2025",https://www.sec.gov/Archives/edgar/data/1806310/000119312525130709/d948981dex993.htm,screenshots/F04.jpg
+F01,"DYN pricing, Dec 2025",https://www.sec.gov/Archives/edgar/data/1818794/000119312525314249/d76666dex991.htm,screenshots/F01.jpg
+F02,"CAPR pricing, Dec 2025",https://www.sec.gov/Archives/edgar/data/1133869/000110465925118934/capr-20251205xex99d1.htm,screenshots/F02.jpg
+F06,"QURE pricing, Jun 2026",https://uniqure.gcs-web.com/node/12871,screenshots/F06.jpg
+F07,"QURE pricing, Sept 2025",https://uniqure.gcs-web.com/node/12301,screenshots/F07.jpg
+F03,"TSHA pricing, Jun 2026",https://www.sec.gov/Archives/edgar/data/0001806310/000119312526282855/d121397dex992.htm,screenshots/F03.jpg
+F05,"RGNX offering, Jul 2026",https://www.sec.gov/Archives/edgar/data/1590877/000119312526308342/d40931d8k.htm,screenshots/F05.jpg
 M05,GEN: RGNX two-day fall in May 2026 (page dimmed by its cookie notice),https://www.genengnews.com/topics/translational-medicine/stockwatch-regenxbio-tumbles-despite-positive-pivotal-data-for-dmd-gene-therapy-candidate/,screenshots/M05.jpg
-N01,PolarisDMD placebo arm: NSAA change by age,https://pmc.ncbi.nlm.nih.gov/articles/PMC8543277/,screenshots/N01.jpg
-N02,China natural history: NSAA change by age,https://pmc.ncbi.nlm.nih.gov/articles/PMC10711157/,screenshots/N02.jpg
-N03,NSAA minimal clinically important difference,https://pmc.ncbi.nlm.nih.gov/articles/PMC10132589/,screenshots/N03.jpg
-P01,FDA PDUFA VII letter: Type C within 75 days,https://www.fda.gov/media/151712/download,screenshots/P01.jpg
-P02,FDA PDUFA VII letter: preliminary responses,https://www.fda.gov/media/151712/download,screenshots/P02.jpg
-P03,FDA PDUFA VII letter: minutes within 30 days,https://www.fda.gov/media/151712/download,screenshots/P03.jpg
-P04,FDA DMD guidance: randomized trials and external controls,https://www.fda.gov/media/92233/download,screenshots/P04.jpg
-P05,"FDA draft guidance, Jan 2025: confirmatory trial “underway”",https://www.fda.gov/media/184831/download,screenshots/P05.jpg
-P06,FDA DMD guidance: dystrophin as potential surrogate,https://www.fda.gov/media/92233/download,screenshots/P06.jpg
-P07,"FDA DMD guidance: effort, coaching and blinding",https://www.fda.gov/media/92233/download,screenshots/P07.jpg
-R01,"RGNX release, 14 May 2026: primary endpoint and SAEs",https://www.sec.gov/Archives/edgar/data/1590877/000119312526222768/rgnx-ex99_2.htm,screenshots/R01.jpg
-R02,"RGNX release, 14 May 2026: one-year function, n=9",https://www.sec.gov/Archives/edgar/data/1590877/000119312526222768/rgnx-ex99_2.htm,screenshots/R02.jpg
-R03,"RGNX release, 14 May 2026: expression against NSAA change",https://www.sec.gov/Archives/edgar/data/1590877/000119312526222768/rgnx-ex99_2.htm,screenshots/R03.jpg
-R04,"RGNX release, 14 May 2026: FDA recommended a randomized trial, external controls may be adequate",https://www.sec.gov/Archives/edgar/data/1590877/000119312526222768/rgnx-ex99_2.htm,screenshots/R04.jpg
-R05,RGNX Q3 2026 release: BLA in Q1 2027,https://www.sec.gov/Archives/edgar/data/1590877/000119312526448559/rgnx-ex99_1.htm,screenshots/R05.jpg
-R06,RGNX Q3 2026 10-Q: planned BLA contents,https://www.sec.gov/Archives/edgar/data/1590877/000119312526448581/rgnx-20260930.htm,screenshots/R06.jpg
-R07,RGNX Q3 2026 10-Q: RGX-121 history,https://www.sec.gov/Archives/edgar/data/1590877/000119312526448581/rgnx-20260930.htm,screenshots/R07.jpg
-R08,"RGNX topline deck: expression, vector copies, fibres by age",https://ir.regenxbio.com/static-files/b554d29e-1bb8-40f1-ba4c-e1494d5172f1,screenshots/R08.jpg
-R09,"RGNX topline deck: safety, n=31",https://ir.regenxbio.com/static-files/b554d29e-1bb8-40f1-ba4c-e1494d5172f1,screenshots/R09.jpg
-R10,"RGNX topline deck: function, age 8+",https://ir.regenxbio.com/static-files/b554d29e-1bb8-40f1-ba4c-e1494d5172f1,screenshots/R10.jpg
-R11,"RGNX MDA deck, Mar 2026: Phase I/II function, n=7",https://www.regenxbio.com/getmedia/434145ae-97f4-4919-a0e6-589c57430f78/MDA-2026-Tesi-Rocha-RGX-202-Oral-Presentation_vF.pdf?ext=.pdf,screenshots/R11.jpg
-R12,"RGNX MDA deck, Mar 2026: cardiac MRI, n=7",https://www.regenxbio.com/getmedia/434145ae-97f4-4919-a0e6-589c57430f78/MDA-2026-Tesi-Rocha-RGX-202-Oral-Presentation_vF.pdf?ext=.pdf,screenshots/R12.jpg
-R13,"RGNX release, 11 Jan 2026: NSAA against cTAP, n=4 (text recoloured for legibility)",https://finviz.com/news/272975/regenxbio-highlights-key-2026-catalysts-and-announces-positive-long-term-functional-outcomes-in-lead-duchenne-gene-therapy-program,screenshots/R13.jpg
-S01,"SLDB 8-K, 11 Mar 2026: Day 90 and Day 360 biopsy table",https://www.sec.gov/Archives/edgar/data/1707502/000119312526102489/sldb-20260311.htm,screenshots/S01.jpg
-S02,"SLDB 8-K, 11 Mar 2026: cardiac wording and AA meeting timing",https://www.sec.gov/Archives/edgar/data/1707502/000119312526102489/sldb-20260311.htm,screenshots/S02.jpg
-S03,"SLDB 8-K, 3 Nov 2025: Day 90 biopsies, n=10",https://www.sec.gov/Archives/edgar/data/1707502/000119312525262795/d87050d8k.htm,screenshots/S03.jpg
-S04,"SLDB 8-K, 3 Nov 2025: LVEF chart and troponin I",https://www.sec.gov/Archives/edgar/data/1707502/000119312525262795/d87050d8k.htm,screenshots/S04.jpg
-S05,"SLDB 8-K, 18 Feb 2025: first three participants",https://www.sec.gov/Archives/edgar/data/1707502/000119312525028123/d913726d8k.htm,screenshots/S05.jpg
-S07,SLDB Q3 2026 10-Q: Type C meeting and update after minutes,https://www.sec.gov/Archives/edgar/data/1707502/000119312526447178/sldb-20260930.htm,screenshots/S07.jpg
-S08,"SLDB Q3 2026 10-Q: 53 dosed, two treatment-related SAEs",https://www.sec.gov/Archives/edgar/data/1707502/000119312526447178/sldb-20260930.htm,screenshots/S08.jpg
-S09,"SLDB Q3 2026 10-Q: ATM use and capacity, Feb 2025 offering",https://www.sec.gov/Archives/edgar/data/1707502/000119312526447178/sldb-20260930.htm,screenshots/S09.jpg
-S10,SLDB Q3 2026 10-Q: cash and runway,https://www.sec.gov/Archives/edgar/data/1707502/000119312526447178/sldb-20260930.htm,screenshots/S10.jpg
-S11,SLDB Q3 2026 10-Q: pre-funded warrants,https://www.sec.gov/Archives/edgar/data/1707502/000119312526447178/sldb-20260930.htm,screenshots/S11.jpg
-S12,SLDB Q3 2026 10-Q: shares outstanding,https://www.sec.gov/Archives/edgar/data/1707502/000119312526447178/sldb-20260930.htm,screenshots/S12.jpg
-S13,SLDB Q3 2026 10-Q: statement of operations,https://www.sec.gov/Archives/edgar/data/1707502/000119312526447178/sldb-20260930.htm,screenshots/S13.jpg
-S14,SLDB Q3 2026 10-Q: risk factor on single-arm trials,https://www.sec.gov/Archives/edgar/data/1707502/000119312526447178/sldb-20260930.htm,screenshots/S14.jpg
-S15,"SLDB 8-K, 6 Mar 2026: private placement",https://www.sec.gov/Archives/edgar/data/1707502/000119312526096709/d81855d8k.htm,screenshots/S15.jpg
-S16,"SLDB 8-K, 18 Feb 2025: 7th participant dosed; mid-2025 FDA request",https://www.sec.gov/Archives/edgar/data/1707502/000119312525028123/d913726d8k.htm,screenshots/S16.jpg
-S17,"SLDB 8-K, 3 Nov 2025: 23 dosed",https://www.sec.gov/Archives/edgar/data/1707502/000119312525262795/d87050d8k.htm,screenshots/S17.jpg
-S18,SLDB Q1 2026 10-Q: 47 dosed,https://www.sec.gov/Archives/edgar/data/1707502/000119312526219337/sldb-20260331.htm,screenshots/S18.jpg
-S19,"SLDB 8-K, 11 Mar 2026: 40 dosed",https://www.sec.gov/Archives/edgar/data/1707502/000119312526102489/sldb-20260311.htm,screenshots/S19.jpg
-S20,"SLDB release, 13 Jan 2026: 33 dosed",https://investors.solidbio.com/news-releases/news-release-details/solid-biosciences-provides-2026-outlook-underscoring,screenshots/S20.jpg
-S21,SLDB Q3 2026 10-Q: potency assay and process batches,https://www.sec.gov/Archives/edgar/data/1707502/000119312526447178/sldb-20260930.htm,screenshots/S21.jpg
-S22,SLDB ICNMD poster 2026: LVEF over time,https://www.solidbio.com/wp-content/uploads/ICNMD_BC_June2026.pdf,screenshots/S22.jpg
-S23,SLDB ICNMD poster 2026: expression and vector copies,https://www.solidbio.com/wp-content/uploads/ICNMD_BC_June2026.pdf,screenshots/S23.jpg
-S24,"SLDB ICNMD poster 2026: enrolment and safety, n=50",https://www.solidbio.com/wp-content/uploads/ICNMD_BC_June2026.pdf,screenshots/S24.jpg
-T01,"SLDB CEO, Jefferies, 16 Nov 2026: 53 for safety, about 12 with one-year function",https://stockanalysis.com/stocks/sldb/transcripts/801019-jefferies-global-healthcare-conference/,screenshots/T01.jpg
-T02,"SLDB CEO, Jefferies: about 30 at one year by year-end; data cut 5–6 months earlier",https://stockanalysis.com/stocks/sldb/transcripts/801019-jefferies-global-healthcare-conference/,screenshots/T02.jpg
-T03,"SLDB CEO, Jefferies: three scenarios",https://stockanalysis.com/stocks/sldb/transcripts/801019-jefferies-global-healthcare-conference/,screenshots/T03.jpg
-T04,"SLDB CEO, Jefferies: functional endpoints",https://stockanalysis.com/stocks/sldb/transcripts/801019-jefferies-global-healthcare-conference/,screenshots/T04.jpg
-T05,"SLDB CEO, Jefferies: what FDA wants, in his account",https://stockanalysis.com/stocks/sldb/transcripts/801019-jefferies-global-healthcare-conference/,screenshots/T05.jpg
-T06,"SLDB CEO, Jefferies: process runs done, filing by mid-2027 if all goes well",https://stockanalysis.com/stocks/sldb/transcripts/801019-jefferies-global-healthcare-conference/,screenshots/T06.jpg
-T07,"SLDB CEO, Jefferies: Phase 3 enrolment time",https://stockanalysis.com/stocks/sldb/transcripts/801019-jefferies-global-healthcare-conference/,screenshots/T07.jpg
+G05,"Guggenheim SLDB note, 7 Aug 2026: additional patients (excerpt)",https://research.alpha-sense.com/,screenshots/G05.jpg
 T08,"SLDB CEO, Cantor, Sept 2026: 3–4 more boys on commercial material",https://stockanalysis.com/stocks/sldb/transcripts/744859-12th-annual-cantor-fitzgerald-global-healthcare-conference/,screenshots/T08.jpg
-T09,"SLDB CEO, Cantor, Sept 2026: “very early January”",https://stockanalysis.com/stocks/sldb/transcripts/744859-12th-annual-cantor-fitzgerald-global-healthcare-conference/,screenshots/T09.jpg
+P01,FDA PDUFA VII letter: Type C within 75 days,https://www.fda.gov/media/151712/download,screenshots/P01.jpg
+P06,FDA DMD guidance: dystrophin as potential surrogate,https://www.fda.gov/media/92233/download,screenshots/P06.jpg
