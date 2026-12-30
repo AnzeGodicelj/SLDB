@@ -1,0 +1,185 @@
+# SGT-003: the benchmarks and what to expect from the FDA update
+
+30 December 2026
+
+This text has five paragraphs and twelve figure legends. The figures are separate PNG files with no title and no explanation in the image. Codes such as S07 are the names of the highlighted source captures in [the report](sldb-fda-update-report-v5.html).
+
+## The benchmarks and what to expect
+
+**The event.** The next event for SGT-003 is FDA’s answer on accelerated approval. SLDB scheduled a Type C meeting for late in the fourth quarter of 2026. It plans to give an update after it receives the formal minutes. FDA’s goal is to issue minutes within 30 days. If the meeting was between 1 and 21 December, the minutes arrive between about 31 December and 20 January. On 30 December 2026, no result was public. The update must answer two questions. Will FDA accept a filing that uses open-label data? Do the first boys show a functional benefit that is related to the microdystrophin protein? The package has safety data for 53 boys, but one-year functional data for only about 12. SLDB has not published a functional result for SGT-003. The SLDB filings also changed between August and November. In August, the meeting was a plan. Now it is scheduled, but SLDB calls the package “preliminary”, and the update waits for the formal minutes. The November filing also adds a risk: suitable comparator data can be late, or not available.
+
+*Sources: SLDB 10-Q for Q3 2026 (S07, S40); FDA PDUFA VII letter (P03); SLDB CEO at the Jefferies conference, 16 November 2026 (T01); SLDB 10-Q for Q2 2026 (S39). Own calculation: the date range for the minutes.*
+
+**The first benchmark is the protein.** Microdystrophin protein in muscle is the surrogate endpoint, so accelerated approval rests on it. Vector copies are not a surrogate endpoint. They show only how much vector reached the muscle. At about 12 weeks, the mean protein level was 60% of normal for SGT-003 (19 boys) and 71% for RGX-202 (30 boys). But the youngest boys increase the RGX-202 mean. It was 58% at ages 4 to 7, and 42% at ages 8 and older. For Elevidys in EMBARK, it was 34%. Do not use these numbers to rank the products. Each company uses its own assay, and each product makes a different protein. SGT-003 keeps repeats 16 and 17, which bind nNOS. RGX-202 keeps the C-terminal domain. Elevidys has neither. FDA says that shortened dystrophins are not equivalent as surrogate endpoints. Thus the important question is not which percentage is higher. It is whether the boys with more protein also move better. RGNX showed this relation in nine boys. SLDB has not shown it.
+
+*Sources: FDA Summary Basis for Elevidys, June 2023 (E20, E26); SLDB poster at ICNMD, June 2026 (S38); ClinicalTrials.gov record of RGX-202 (NCT05693142) (R27); SLDB 8-K, 11 March 2026 (S01, S29); RGNX topline slides, May 2026 (R08); FDA review of Elevidys, June 2024 (E01, E24); RGNX slides at MDA, March 2026 (R19); EMBARK paper, one year (PMC11750718) (E19); RGNX release, 14 May 2026 (R03).*
+
+**The second benchmark is function at one year.** The number to compare with is +2.99 points on the NSAA, a score of motor function from 0 to 34. It comes from nine boys who got RGX-202, compared with an external control group. The history of Elevidys shows why this number needs care. In ENDEAVOR, Elevidys gave +3.2 points against external controls. In EMBARK, it gave only +0.65 points against placebo, and the difference was not significant. One cause was the control group: the boys who got placebo did 1.1 to 2.0 points better than the external controls. Thus a result of about +3 points for SGT-003 equals the benchmark, but it does not prove a benefit of that size. A strong result has three parts. The benefit is more than +3 points in boys of the same age. The lower limit of the interval is above about +1 to +2 points. The timed tests and stride velocity agree with the NSAA. Do not expect a precise number. With 12 boys, the margin of error is about ±2 to ±3 points. The number can also move. RGNX reported 6.6 points in four boys, then 3.7 points in seven boys, and then 3.0 points in the nine boys of its pivotal study. The boys and the comparison method changed between these reports.
+
+*Sources: RGNX release, 14 May 2026 (R02); ENDEAVOR abstract (PubMed 37539981) (E13); EMBARK paper, one year (PMC11750718) (E05); Guggenheim SRPT note, 27 April 2023 (G02); RGNX release, 11 January 2026 (R13); RGNX slides at MDA, March 2026 (R11). Own calculation: the difference between the placebo group and the external controls, and the margin of error for 12 boys.*
+
+**The third benchmark is safety, and here SGT-003 can look different.** SGT-003 uses half the RGX-202 dose, and its preventive immune regimen has steroids only. RGX-202 also needs eculizumab and sirolimus. SLDB reports no myocarditis and no drug-induced liver injury, and RGNX reports one case of each. But the data do not show a clear winner. Two boys had serious treatment-related events in each program: 2 of 53 for SGT-003 and 2 of 31 for RGX-202. SLDB also reports a low platelet count in 26% of boys, and one of its two serious events was an immune reaction in muscle. Zero cases in 53 boys can still mean a true rate of up to about 6%. Elevidys shows why this is important. Fatal liver failure occurred after approval, and FDA added a boxed warning and limited the use. The heart data support the safety case, but they do not show a benefit. Mean ejection fraction was about 63% at the start and about 64% at one year. Only six boys have a one-year value, and there is no control group.
+
+*Sources: SLDB poster at ICNMD, June 2026 (S38, S24, S22); RGNX topline slides, May 2026 (R30, R09); SLDB 10-Q for Q3 2026 (S08); RGNX slides at MDA, March 2026 (R14); FDA release on Elevidys, 14 November 2025 (E12). Own calculation: the upper limit for zero cases (rule of three).*
+
+**What to expect.** Expect one update that gives FDA’s answer and the data together. The most probable answer is not a clear yes or no. A reasonable estimate is a 50% probability that the path stays open but FDA wants one-year data from more boys. The probability is 25% that FDA supports a filing now, 20% that it wants randomized data first, and 5% that the answer is not clear. This is a judgment, not the output of a model. A request for more data can cost months, not years, because about 30 boys now have one year of follow-up. The confirmatory trial is the weak point. SRPT had 125 boys randomized and dosed in EMBARK before approval. IMPACT has a target of 80 boys. An estimate from its open sites gives about 6 boys dosed (range 3 to 10). The best external signal is RGNX, which planned its pre-filing meeting for the same quarter. On the day of the update, read FDA’s words first, then the functional data, and then the safety data. A quotation from the minutes is strong, and “constructive” with no detail is weak. SLDB has cash into the first half of 2028, so it does not need a raise. But a raise can follow the news. QURE, for example, sold shares six days after it announced FDA’s support.
+
+*Sources: SLDB 10-Q for Q3 2026 (S07, S10); Guggenheim SLDB note, 4 November 2026 (G07); SLDB CEO at the Jefferies conference, 16 November 2026 (T02); SRPT briefing document, May 2023 (E16); ClinicalTrials.gov record of IMPACT (NCT07160634) (S25); RGNX release for Q3 2026 (R05); QURE release, 17 June 2026 (A01); QURE prospectus, June 2026 (F06). Own calculation: the number of boys dosed in IMPACT. The four probabilities are a judgment.*
+
+## Which figures fit which paragraph
+
+| Paragraph | Figures |
+| --- | --- |
+| The event | 10 |
+| The first benchmark: protein | 1, 2, 3, 7 |
+| The second benchmark: function | 4, 5, 6, also 3 and 7 |
+| The third benchmark: safety | 8 |
+| What to expect | 9, 10, 11, 12 |
+
+If you want only three figures, use 1, 4 and 9. They show the protein, the functional benchmark and the possible answers from FDA.
+
+## Figure legends
+
+### Figure 1
+
+Image: [sldb-v5-fig01-microdystrophin-protein.png](figures-v5/sldb-v5-fig01-microdystrophin-protein.png)
+
+**The mean microdystrophin level of SGT-003 is in the same range as that of RGX-202.** Each bar shows the mean microdystrophin in muscle about 12 weeks after the dose, measured by western blot, as a percentage of normal. Teal: SLDB (SGT-003). Dark grey: RGNX (RGX-202), for all boys and by age group. Hatched: SRPT (Elevidys), in two studies. n: number of boys. Each company uses its own assay and reference sample.
+
+**What it means.** SGT-003 gets to this level with half the RGX-202 dose, so the quantity of protein is not a clear weak point. But the bars do not rank the products. Age has a large effect: the RGX-202 mean falls from 115% at ages 1 to 3 to 42% at ages 8 and older. The results also differ a lot between boys in the same group: for RGNX and SRPT, the standard deviation is 0.6 to 1.2 times the mean.
+
+**Why it is important.** This protein is the surrogate endpoint, so accelerated approval rests on it. SLDB has this part of the case. The part that is missing is the relation between the protein and function (Figure 7).
+
+*Sources: SLDB 8-K, 11 March 2026 (S01); SLDB poster at ICNMD, June 2026 (S23); RGNX topline slides, May 2026 (R08); RGNX release, 14 May 2026 (R01); FDA review of Elevidys, June 2024 (E01). Own calculation: the standard deviation divided by the mean.*
+
+### Figure 2
+
+Image: [sldb-v5-fig02-vector-copies.png](figures-v5/sldb-v5-fig02-vector-copies.png)
+
+**SGT-003 delivers about half as many vector copies as RGX-202, at half the dose.** Each bar shows the mean number of vector genome copies for each nucleus in muscle, about 12 weeks after the dose. The groups and the colors are the same as in Figure 1. The assays are different: RGNX used qPCR, and SRPT used droplet digital PCR.
+
+**What it means.** Copies show how much vector reached the muscle. They do not show how much protein the muscle makes. In the three RGX-202 age groups, the copies stay between 17.7 and 21.9, but the protein falls from 115% to 42% of normal. SGT-003 makes 60% of normal with 11 copies, so it needs fewer copies than RGX-202 for a similar quantity of protein.
+
+**Why it is important.** This supports the claim that SGT-003 needs less vector than RGX-202, and it helps to explain why half the dose can be sufficient. It does not rank the three products: Elevidys makes even more protein for each copy, and the assays are different. Vector copies are not the surrogate endpoint, and they are not a basis for accelerated approval. Use this figure for delivery only.
+
+*Sources: SLDB 8-K, 11 March 2026 (S01); SLDB poster at ICNMD, June 2026 (S23); RGNX topline slides, May 2026 (R08); FDA review of Elevidys, June 2024 (E02). Own calculation: the quantity of protein for each copy.*
+
+### Figure 3
+
+Image: [sldb-v5-fig03-first-results-shrink.png](figures-v5/sldb-v5-fig03-first-results-shrink.png)
+
+**In both programs, the first small group of boys gave higher values than the larger groups that came later.** Each point is one disclosure. (A) Mean microdystrophin for SGT-003 (SLDB) at Day 90. (B) Mean vector copies for SGT-003 at Day 90. (C) One-year NSAA benefit for RGX-202 (RGNX). In A and B, each disclosure added boys to the same group. In C, the first value is against a prediction model, and the later values are against external control groups. The third group in C is the pivotal study. n: number of boys. NSAA: North Star Ambulatory Assessment, a score of motor function from 0 to 34.
+
+**What it means.** Microdystrophin for SGT-003 fell from 110% of normal in three boys to 60% in 19 boys. The RGX-202 benefit fell from 6.6 points in four boys to 2.99 points in nine boys. Part of that fall can come from the change of method. A mean from a few boys is not stable, and here the first groups gave the highest values.
+
+**Why it is important.** The first functional result for SGT-003 will come from about 12 boys. Expect it to change when more boys are added, and expect FDA to know this. A good first number is a start. It is not the final benefit.
+
+*Sources: SLDB 8-K, 18 February 2025 (S05); SLDB 8-K, 3 November 2025 (S03); SLDB 8-K, 11 March 2026 (S01); RGNX release, 11 January 2026 (R13); RGNX slides at MDA, March 2026 (R11); RGNX release, 14 May 2026 (R02).*
+
+### Figure 4
+
+Image: [sldb-v5-fig04-nsaa-benefit-by-control-group.png](figures-v5/sldb-v5-fig04-nsaa-benefit-by-control-group.png)
+
+**A benefit of about +3 points came from external controls. Against placebo, the benefit was less than +1 point.** Each point shows the difference in NSAA change at one year between treated boys and control boys, and each line shows the 95% interval. Filled points: RGNX (RGX-202). Open points: SRPT (Elevidys). n: number of treated boys. “63 v 61”: treated boys against boys who got placebo. The five boys aged 8 and older are part of the nine boys. The grey band (2.3 to 3.5 points) shows the smallest meaningful change in boys aged 7 to 10, as one study estimated it. The ENDEAVOR interval comes from the standard error. NSAA: North Star Ambulatory Assessment, a score of motor function from 0 to 34.
+
+**What it means.** The type of control group decides much of the result. Elevidys gave +3.2 points against external controls and +0.65 points against placebo. The RGX-202 benchmark of +2.99 points comes from the first type of comparison, and the SGT-003 result will too.
+
+**Why it is important.** This is the most important figure for the functional update. A result near +3 points for SGT-003 equals the benchmark, but it does not prove a benefit of that size. Look first at the lower limit of the interval and at the method of the control group, and only then at the mean.
+
+*Sources: RGNX release, 14 May 2026 (R02); RGNX topline slides, May 2026 (R10); RGNX slides at MDA, March 2026 (R11); ENDEAVOR abstract (PubMed 37539981) (E13); EMBARK paper, one year (PMC11750718) (E05); FDA review of Elevidys, June 2024 (E23); Study 102 paper (PMC10366687) (E09); Smallest meaningful NSAA change (PMC10132589) (N03). Own calculation: the ENDEAVOR interval.*
+
+### Figure 5
+
+Image: [sldb-v5-fig05-external-control-v-placebo.png](figures-v5/sldb-v5-fig05-external-control-v-placebo.png)
+
+**The boys who got placebo in EMBARK did 1.1 to 2.0 points better than the external control groups.** Each bar shows the mean change in NSAA score in one year, in boys who did not get gene therapy. Hatched bars are external control groups that SRPT used. Solid bars are the placebo groups of two randomized trials. The study populations were not the same. NSAA: North Star Ambulatory Assessment, a score of motor function from 0 to 34.
+
+**What it means.** External controls can make a product look better than it is. The Elevidys benefit fell by about 2.5 points between ENDEAVOR and EMBARK. About 1.1 of these points came from the control group, which did better in EMBARK. The other 1.4 points came from the treated boys, who gained 4.0 points in ENDEAVOR and 2.6 points in EMBARK.
+
+**Why it is important.** INSPIRE DUCHENNE has no placebo group, so SLDB must use external controls. A simple test is possible on the day of the update. Subtract 1 to 2 points from the lower limit of the reported benefit, and see if it is still above zero. This is a test, not a correction.
+
+*Sources: Guggenheim SRPT note, 27 April 2023 (G02); Study 102 paper (PMC10366687) (E09); EMBARK paper, one year (PMC11750718) (E05); ENDEAVOR abstract (PubMed 37539981) (E13). Own calculation: the parts of the 2.5-point fall.*
+
+### Figure 6
+
+Image: [sldb-v5-fig06-margin-of-error.png](figures-v5/sldb-v5-fig06-margin-of-error.png)
+
+**With 12 boys, the margin of error is 2.0 to 3.2 points, against a benchmark of 2.99 points.** Each line shows the half-width of the 95% interval for a mean NSAA change in one year, by the number of treated boys. Three published standard deviations (SD) are used: 3.1 (EMBARK), 3.7 (placebo boys older than 6 in a trial of edasalonexent) and 5.0 (boys aged 6 or older in China). The dashed line is the RGX-202 benefit. The error of the control group is not included. NSAA: North Star Ambulatory Assessment, a score of motor function from 0 to 34.
+
+**What it means.** With 12 boys, the mean benefit must be more than 2.0 to 3.2 points before the interval excludes zero. With 30 boys, this limit falls to 1.2 to 1.9 points. Thus a small first group can give a good mean that is not statistically clear.
+
+**Why it is important.** This gives FDA a statistical reason to ask for more follow-up, which is the most probable result in Figure 9. It also means that 12 boys cannot show that SGT-003 is better than RGX-202. More boys make the interval narrower, but they do not correct a control group that is not well matched.
+
+*Sources: EMBARK paper, one year (PMC11750718) (E05); PolarisDMD placebo group (PMC8543277) (N01); Natural history in China (PMC10711157) (N02); RGNX release, 14 May 2026 (R02). Own calculation: all margins of error.*
+
+### Figure 7
+
+Image: [sldb-v5-fig07-protein-v-function.png](figures-v5/sldb-v5-fig07-protein-v-function.png)
+
+**In nine boys, more RGX-202 protein was related to better function at one year.** Each dot is one boy who got RGX-202 (RGNX). The horizontal axis shows microdystrophin at Week 12, and the vertical axis shows the change in NSAA score at one year. The values were read from the published chart by eye. The line is a linear fit. RGNX gives a Spearman correlation of 0.94 (p=0.0002), and p=0.0132 after adjustment for age and baseline function. NSAA: North Star Ambulatory Assessment, a score of motor function from 0 to 34.
+
+**What it means.** The three boys with about 30% of normal or less all lost points. The six boys with about 40% or more all gained points. This suggests that the protein has an effect, but nine boys cannot prove it. Age can influence both values: younger boys make more protein, and they also have better one-year changes without gene therapy.
+
+**Why it is important.** This is the evidence that FDA wants, as both companies report, because it connects the surrogate endpoint with function. RGNX has published it, and SLDB has not. For SGT-003, one dot for each boy will say more than a high mean protein level.
+
+*Sources: RGNX release, 14 May 2026 (R03, R04); RGNX topline slides, May 2026 (R29, R08); SLDB CEO at the Jefferies conference, 16 November 2026 (T05); PolarisDMD placebo group (PMC8543277) (N01); Natural history in China (PMC10711157) (N02).*
+
+### Figure 8
+
+Image: [sldb-v5-fig08-ejection-fraction.png](figures-v5/sldb-v5-fig08-ejection-fraction.png)
+
+**Mean ejection fraction stayed stable for one year after SGT-003, but only six boys have a one-year value.** Each point shows the mean left ventricular ejection fraction. The rows under the axis show the number of boys at each time point. SLDB (SGT-003) used echocardiography, and the values were read from the poster chart by eye. RGNX (RGX-202) used cardiac MRI. SRPT is Elevidys in EMBARK, at the start and at three years.
+
+**What it means.** The SGT-003 data show no sign of harm to the heart in the first year. They do not show a benefit. The group is smaller and different at each time point, and there is no control group. The improvement that SLDB reports comes from the boys who started at or below the normal range. Only three of these boys have one-year data.
+
+**Why it is important.** A true cardiac benefit would separate SGT-003 from the other two products, but these data cannot carry that claim yet. Use them as support for safety. On the day of the update, look for more boys at one year, and for the same boys at both time points.
+
+*Sources: SLDB poster at ICNMD, June 2026 (S22); SLDB 8-K, 3 November 2025 (S04); RGNX slides at MDA, March 2026 (R12); EMBARK paper, three years (PMC13782280) (E08).*
+
+### Figure 9
+
+Image: [sldb-v5-fig09-fda-minutes-estimate.png](figures-v5/sldb-v5-fig09-fda-minutes-estimate.png)
+
+**The most probable answer is that the path stays open, but FDA wants more follow-up.** Each bar shows the estimated probability of one result of the Type C meeting. These numbers are a judgment from the evidence, not the output of a model.
+
+**What it means.** The accelerated path stays open in 75% of cases (50% and 25%), but SLDB can file with the current package in only 25%. Thus a headline that says FDA is open to accelerated approval does not tell you if the company can file.
+
+**Why it is important.** The result decides the date of the filing. Support now makes a complete filing possible by about mid-2027. A request for more follow-up makes that date difficult. A request for randomized data first moves the filing to about 2030, when the last boys in IMPACT reach the 18-month endpoint.
+
+*Sources: SLDB CEO at the Jefferies conference, 16 November 2026 (T03, T01, T02, T06, T07, T05); RGNX 10-Q for Q3 2026 (R06); SLDB 10-Q for Q3 2026 (S14); RGNX release, 14 May 2026 (R04); SLDB 8-K, 11 March 2026 (S02). Own calculation: the filing in about 2030. The four probabilities are a judgment.*
+
+### Figure 10
+
+Image: [sldb-v5-fig10-boys-dosed.png](figures-v5/sldb-v5-fig10-boys-dosed.png)
+
+**SLDB dosed 53 boys, but only the boys dosed more than one year ago can give one-year data.** Each point shows the total number of boys dosed with SGT-003 in INSPIRE DUCHENNE at one disclosure, from February 2025 to November 2026.
+
+**What it means.** To estimate the number of boys with one-year data, look back 12 months on the line. The CEO used this method: SLDB dosed about 30 boys by January 2026, so about 30 boys have one-year data at the end of 2026. The data in the FDA package are five to six months older, so the package has only about 12 boys. The total did not change between June and November 2026.
+
+**Why it is important.** This explains why the functional package is small, although 53 boys got a dose. It also explains why a request for more follow-up does not have to cost years. These boys already have their dose, and the data arrive with time.
+
+*Sources: SLDB 8-K, 18 February 2025 (S16); SLDB 8-K, 3 November 2025 (S17); SLDB release, 13 January 2026 (S20); SLDB 8-K, 11 March 2026 (S19); SLDB 10-Q for Q1 2026 (S18); SLDB poster at ICNMD, June 2026 (S24); SLDB 10-Q for Q3 2026 (S08); SLDB CEO at the Jefferies conference, 16 November 2026 (T01, T02).*
+
+### Figure 11
+
+Image: [sldb-v5-fig11-embark-house-scenarios.png](figures-v5/sldb-v5-fig11-embark-house-scenarios.png)
+
+**Before EMBARK, the house view gave the lowest probability to the result that occurred.** Each bar shows the probability that the Guggenheim note of 12 October 2023 gave to one result of EMBARK. The trial reported less than three weeks later: p=0.24, with no significant benefit in either age group.
+
+**What it means.** The result matched the case with a probability of 20%. Protein in the muscle and positive open-label data were not sufficient for a clear benefit against placebo.
+
+**Why it is important.** The SGT-003 package has the same type of evidence: protein data and open-label function. A case with a probability of 20% is not rare, and in Figure 9 the request for randomized data has the same probability. Keep that case in the plan for the day of the update.
+
+*Sources: Guggenheim SRPT note, 12 October 2023 (G03); Guggenheim SRPT note, 27 April 2023 (G06); Guggenheim SRPT note, 30 October 2023 (G01); EMBARK paper, one year (PMC11750718) (E05); FDA review of Elevidys, June 2024 (E23).*
+
+### Figure 12
+
+Image: [sldb-v5-fig12-offering-prices.png](figures-v5/sldb-v5-fig12-offering-prices.png)
+
+**Recent offerings had prices from 20% below to 6% above the last price.** Each bar shows the offering price against the last price that the prospectus gives. The label gives the ticker, the date and the offering price. This is a selected set of companies in gene therapy and muscle disease, not a systematic sample.
+
+**What it means.** Good news does not always give a good price. QURE sold shares at 7% below the last price, six days after it announced FDA’s support. RGNX sold shares at 20% below the last price, two months after it reported positive data. SLDB sold shares at the last price in February 2025, on the day of its first SGT-003 data.
+
+**Why it is important.** SLDB has cash into the first half of 2028, so it does not need a raise now. But it can raise money after the update, as other companies did. This figure gives a range for the price of such a raise, and thus for the number of new shares.
+
+*Sources: RGNX prospectus, July 2026 (F05); TSHA prospectus, June 2026 (F03); QURE prospectus, September 2025 (F07); QURE prospectus, June 2026 (F06); CAPR prospectus, December 2025 (F02); SLDB prospectus, February 2025 (F08); DYN prospectus, December 2025 (F01); TSHA prospectus, May 2025 (F04); QURE release, 17 June 2026 (A01); RGNX release, 14 May 2026 (R02); SLDB 8-K, 18 February 2025 (S05); SLDB 10-Q for Q3 2026 (S10). Own calculation: the difference between the two prices.*
