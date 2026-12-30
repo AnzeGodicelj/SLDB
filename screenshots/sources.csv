@@ -1,6 +1,6 @@
 ﻿code,source,link,file
-A01,"QURE release, 17 Jun 2026: FDA accepts Phase I/II as BLA basis",https://finviz.com/news/362271/uniqure-announces-plan-for-bla-submission-for-amt-130-in-huntingtons-disease,screenshots/A01.png
-A02,"CAPR release, 20 Nov 2026: second complete response letter",https://finviz.com/news/425921/capricor-therapeutics-provides-regulatory-update-on-deramiocel-bla-for-duchenne-muscular-dystrophy,screenshots/A02.png
+A01,"QURE release, 17 Jun 2026: FDA accepts Phase I/II as BLA basis",https://www.sec.gov/Archives/edgar/data/1590560/000110465926074853/tm2618105d1_ex99-1.htm,screenshots/A01.png
+A02,"CAPR release, 20 Nov 2026: second complete response letter",https://www.sec.gov/Archives/edgar/data/1133869/000110465926130730/capr-ex99d1.htm,screenshots/A02.png
 A03,"FDA release, Sept 2026: Fayuvi approved on a single-arm study",https://www.fda.gov/news-events/press-announcements/fda-approves-first-gene-therapy-pediatric-patients-sanfilippo-syndrome-type,screenshots/A03.png
 B01,"Lai et al., J Clin Invest 2009: repeats 16 and 17 put nNOS at the muscle membrane",https://pmc.ncbi.nlm.nih.gov/articles/PMC2648692/,screenshots/B01.png
 B02,"Hakim et al., Mol Ther Methods Clin Dev 2017: the parts of the five-repeat microdystrophin",https://pmc.ncbi.nlm.nih.gov/articles/PMC5596503/,screenshots/B02.png
@@ -29,13 +29,15 @@ E22,"FDA summary basis, June 2023, p18: NSAA cannot be compared with external so
 E23,"FDA review, June 2024, p48: EMBARK beside Study 102, by age",https://www.fda.gov/media/179486/download,screenshots/E23.png
 E24,"FDA review, June 2024, p20: shortened dystrophins are not equivalent as surrogate endpoints",https://www.fda.gov/media/179486/download,screenshots/E24.png
 E25,"FDA review, June 2024, p48: the trend between expression and outcome used 25% of the boys",https://www.fda.gov/media/179486/download,screenshots/E25.png
-F01,"DYN pricing, Dec 2025",https://www.sec.gov/Archives/edgar/data/1818794/000119312525314249/d76666dex991.htm,screenshots/F01.png
-F02,"CAPR pricing, Dec 2025",https://www.sec.gov/Archives/edgar/data/1133869/000110465925118934/capr-20251205xex99d1.htm,screenshots/F02.png
-F03,"TSHA pricing, Jun 2026",https://www.sec.gov/Archives/edgar/data/0001806310/000119312526282855/d121397dex992.htm,screenshots/F03.png
-F04,"TSHA pricing, May 2025",https://www.sec.gov/Archives/edgar/data/1806310/000119312525130709/d948981dex993.htm,screenshots/F04.png
-F05,"RGNX offering, Jul 2026",https://www.sec.gov/Archives/edgar/data/1590877/000119312526308342/d40931d8k.htm,screenshots/F05.png
-F06,"QURE pricing, Jun 2026",https://uniqure.gcs-web.com/node/12871,screenshots/F06.png
-F07,"QURE pricing, Sept 2025",https://uniqure.gcs-web.com/node/12301,screenshots/F07.png
+E26,"FDA summary basis, June 2023, p13: vector copies for each nucleus, under “Vector Biodistribution”",https://www.fda.gov/media/169746/download,screenshots/E26.png
+F01,"DYN prospectus, Dec 2025: last reported price and offering price",https://www.sec.gov/Archives/edgar/data/1818794/000119312525314307/d72555d424b5.htm,screenshots/F01.png
+F02,"CAPR prospectus, Dec 2025: last reported price and offering price",https://www.sec.gov/Archives/edgar/data/1133869/000110465925118947/tm2532720-2_424b5.htm,screenshots/F02.png
+F03,"TSHA prospectus, Jun 2026: last reported price and offering price",https://www.sec.gov/Archives/edgar/data/1806310/000119312526282846/d95601d424b5.htm,screenshots/F03.png
+F04,"TSHA prospectus, May 2025: last reported price and offering price",https://www.sec.gov/Archives/edgar/data/1806310/000119312525130693/d887492d424b5.htm,screenshots/F04.png
+F05,"RGNX prospectus, Jul 2026: last close and offering price",https://www.sec.gov/Archives/edgar/data/1590877/000119312526308027/d133519d424b5.htm,screenshots/F05.png
+F06,"QURE prospectus, Jun 2026: last reported price and offering price",https://www.sec.gov/Archives/edgar/data/1590560/000110465926077336/tm2618428-2_424b5.htm,screenshots/F06.png
+F07,"QURE prospectus, Sept 2025: last reported price and offering price",https://www.sec.gov/Archives/edgar/data/1590560/000110465925093983/tm2526258-2_424b5.htm,screenshots/F07.png
+F08,"SLDB prospectus, Feb 2025: last reported price and offering price",https://www.sec.gov/Archives/edgar/data/1707502/000119312525028685/d833320d424b5.htm,screenshots/F08.png
 G01,"Guggenheim SRPT note, 30 Oct 2023 (excerpt)",https://research.alpha-sense.com/,screenshots/G01.png
 G02,"Guggenheim SRPT note, 27 Apr 2023: external-control assumptions (table excerpt)",https://research.alpha-sense.com/,screenshots/G02.png
 G03,"Guggenheim SRPT note, 12 Oct 2023: EMBARK scenarios (table excerpt)",https://research.alpha-sense.com/,screenshots/G03.png
@@ -47,7 +49,7 @@ G08,"Guggenheim SLDB note, 4 Nov 2026: risk to the dystrophin criterion (excerpt
 M01,"AlphaSense: SLDB previous close, 29 Dec 2026",https://research.alpha-sense.com/,screenshots/M01.png
 M02,"AlphaSense: SRPT previous close, 29 Dec 2026",https://research.alpha-sense.com/,screenshots/M02.png
 M03,"AlphaSense: RGNX previous close, 29 Dec 2026",https://research.alpha-sense.com/,screenshots/M03.png
-M05,GEN: RGNX two-day fall in May 2026 (page dimmed by its cookie notice),https://www.genengnews.com/topics/translational-medicine/stockwatch-regenxbio-tumbles-despite-positive-pivotal-data-for-dmd-gene-therapy-candidate/,screenshots/M05.png
+M05,GEN: RGNX two-day fall in May 2026,https://www.genengnews.com/topics/translational-medicine/stockwatch-regenxbio-tumbles-despite-positive-pivotal-data-for-dmd-gene-therapy-candidate/,screenshots/M05.png
 N01,PolarisDMD placebo arm: NSAA change by age,https://pmc.ncbi.nlm.nih.gov/articles/PMC8543277/,screenshots/N01.png
 N02,China natural history: NSAA change by age,https://pmc.ncbi.nlm.nih.gov/articles/PMC10711157/,screenshots/N02.png
 N03,NSAA minimal clinically important difference,https://pmc.ncbi.nlm.nih.gov/articles/PMC10132589/,screenshots/N03.png
@@ -70,21 +72,27 @@ R09,"RGNX topline deck: safety, n=31",https://ir.regenxbio.com/static-files/b554
 R10,"RGNX topline deck: function, age 8+",https://ir.regenxbio.com/static-files/b554d29e-1bb8-40f1-ba4c-e1494d5172f1,screenshots/R10.png
 R11,"RGNX MDA deck, Mar 2026: Phase I/II function, n=7",https://www.regenxbio.com/getmedia/434145ae-97f4-4919-a0e6-589c57430f78/MDA-2026-Tesi-Rocha-RGX-202-Oral-Presentation_vF.pdf?ext=.pdf,screenshots/R11.png
 R12,"RGNX MDA deck, Mar 2026: cardiac MRI, n=7",https://www.regenxbio.com/getmedia/434145ae-97f4-4919-a0e6-589c57430f78/MDA-2026-Tesi-Rocha-RGX-202-Oral-Presentation_vF.pdf?ext=.pdf,screenshots/R12.png
-R13,"RGNX release, 11 Jan 2026: NSAA against cTAP, n=4 (text recolored for legibility)",https://finviz.com/news/272975/regenxbio-highlights-key-2026-catalysts-and-announces-positive-long-term-functional-outcomes-in-lead-duchenne-gene-therapy-program,screenshots/R13.png
+R13,"RGNX release, 11 Jan 2026: NSAA against cTAP, n=4",https://ir.regenxbio.com/news-releases/news-release-details/regenxbio-highlights-key-2026-catalysts-and-announces-positive,screenshots/R13.png
 R14,"RGNX MDA deck, Mar 2026, p5: the immune regimen for RGX-202",https://www.regenxbio.com/getmedia/434145ae-97f4-4919-a0e6-589c57430f78/MDA-2026-Tesi-Rocha-RGX-202-Oral-Presentation_vF,screenshots/R14.png
-R16,"RGNX release, 24 Aug 2026: the Duchenne filing was planned for that quarter",https://www.sec.gov/Archives/edgar/data/1590877/000119312526363786/rgnx-ex99_1.htm,screenshots/R16.png
-R17,"RGNX topline deck, p13: the primary endpoint for accelerated approval is expression above 10%",https://ir.regenxbio.com/static-files/b554d29e-1bb8-40f1-ba4c-e1494d5172f1,screenshots/R17.png
 R18,"RGNX topline deck, p20: how the external control group was built",https://ir.regenxbio.com/static-files/b554d29e-1bb8-40f1-ba4c-e1494d5172f1,screenshots/R18.png
 R19,"RGNX MDA deck, Mar 2026, p3: the RGX-202 protein, with the C-terminal domain",https://www.regenxbio.com/getmedia/434145ae-97f4-4919-a0e6-589c57430f78/MDA-2026-Tesi-Rocha-RGX-202-Oral-Presentation_vF,screenshots/R19.png
 R20,"RGNX MDA deck, Mar 2026, p4: the mouse evidence for the C-terminal domain",https://www.regenxbio.com/getmedia/434145ae-97f4-4919-a0e6-589c57430f78/MDA-2026-Tesi-Rocha-RGX-202-Oral-Presentation_vF,screenshots/R20.png
+R21,"RGNX MDA deck, Mar 2026, p2: RGX-202 uses the NAV AAV8 vector",https://www.regenxbio.com/getmedia/434145ae-97f4-4919-a0e6-589c57430f78/MDA-2026-Tesi-Rocha-RGX-202-Oral-Presentation_vF,screenshots/R21.png
+R22,ClinicalTrials.gov NCT05693142: the mutations that Parts 2 and 3 of the RGX-202 study exclude,https://clinicaltrials.gov/study/NCT05693142,screenshots/R22.png
+R25,"RGNX release, 24 Aug 2026: the Duchenne filing was planned for that quarter",https://www.sec.gov/Archives/edgar/data/1590877/000119312526363786/rgnx-ex99_1.htm,screenshots/R25.png
+R26,"RGNX topline deck, p13: the primary endpoint for accelerated approval is expression above 10%",https://ir.regenxbio.com/static-files/b554d29e-1bb8-40f1-ba4c-e1494d5172f1,screenshots/R26.png
+R27,ClinicalTrials.gov NCT05693142: protein is the primary outcome; vector genomes are pharmacokinetics,https://clinicaltrials.gov/study/NCT05693142,screenshots/R27.png
+R28,ClinicalTrials.gov NCT05693142: the confirmatory part has about 30 boys and is open label,https://clinicaltrials.gov/study/NCT05693142,screenshots/R28.png
+R29,"RGNX topline deck, p24: the relation after adjustment for age and baseline function",https://ir.regenxbio.com/static-files/b554d29e-1bb8-40f1-ba4c-e1494d5172f1,screenshots/R29.png
+R30,"RGNX topline deck, p10: the pivotal study, its dose and its endpoints",https://ir.regenxbio.com/static-files/b554d29e-1bb8-40f1-ba4c-e1494d5172f1,screenshots/R30.png
 S01,"SLDB 8-K, 11 Mar 2026: Day 90 and Day 360 biopsy table",https://www.sec.gov/Archives/edgar/data/1707502/000119312526102489/sldb-20260311.htm,screenshots/S01.png
 S02,"SLDB 8-K, 11 Mar 2026: cardiac wording and AA meeting timing",https://www.sec.gov/Archives/edgar/data/1707502/000119312526102489/sldb-20260311.htm,screenshots/S02.png
 S03,"SLDB 8-K, 3 Nov 2025: Day 90 biopsies, n=10",https://www.sec.gov/Archives/edgar/data/1707502/000119312525262795/d87050d8k.htm,screenshots/S03.png
 S04,"SLDB 8-K, 3 Nov 2025: LVEF chart and troponin I",https://www.sec.gov/Archives/edgar/data/1707502/000119312525262795/d87050d8k.htm,screenshots/S04.png
-S05,"SLDB 8-K, 18 Feb 2025: first three participants",https://www.sec.gov/Archives/edgar/data/1707502/000119312525028123/d913726d8k.htm,screenshots/S05.png
+S05,"SLDB 8-K, 18 Feb 2025: the first three boys, with vector copies",https://www.sec.gov/Archives/edgar/data/1707502/000119312525028123/d913726d8k.htm,screenshots/S05.png
 S07,SLDB Q3 2026 10-Q: Type C meeting and update after minutes,https://www.sec.gov/Archives/edgar/data/1707502/000119312526447178/sldb-20260930.htm,screenshots/S07.png
 S08,"SLDB Q3 2026 10-Q: 53 dosed, two treatment-related SAEs",https://www.sec.gov/Archives/edgar/data/1707502/000119312526447178/sldb-20260930.htm,screenshots/S08.png
-S09,"SLDB Q3 2026 10-Q: ATM use and capacity, Feb 2025 offering",https://www.sec.gov/Archives/edgar/data/1707502/000119312526447178/sldb-20260930.htm,screenshots/S09.png
+S09,SLDB Q3 2026 10-Q: ATM use and capacity,https://www.sec.gov/Archives/edgar/data/1707502/000119312526447178/sldb-20260930.htm,screenshots/S09.png
 S10,SLDB Q3 2026 10-Q: cash and runway,https://www.sec.gov/Archives/edgar/data/1707502/000119312526447178/sldb-20260930.htm,screenshots/S10.png
 S11,SLDB Q3 2026 10-Q: pre-funded warrants,https://www.sec.gov/Archives/edgar/data/1707502/000119312526447178/sldb-20260930.htm,screenshots/S11.png
 S12,SLDB Q3 2026 10-Q: shares outstanding,https://www.sec.gov/Archives/edgar/data/1707502/000119312526447178/sldb-20260930.htm,screenshots/S12.png
@@ -105,16 +113,20 @@ S26,ClinicalTrials.gov NCT07160634: IMPACT site status (contact details removed)
 S27,"SLDB release, 7 May 2026: first boy dosed in IMPACT",https://investors.solidbio.com/node/12271,screenshots/S27.png
 S28,"ClinicalTrials.gov NCT07160634: record history, dates of site updates",https://clinicaltrials.gov/study/NCT07160634?tab=history,screenshots/S28.png
 S29,"SLDB 8-K, 11 Mar 2026: the R16/R17 claim and the full biopsy table",https://www.sec.gov/Archives/edgar/data/1707502/000119312526102489/sldb-20260311.htm,screenshots/S29.png
-S30,ClinicalTrials.gov NCT07160634: IMPACT excludes some mutations by exon,https://clinicaltrials.gov/study/NCT07160634,screenshots/S30.png
+S30,"ClinicalTrials.gov NCT07160634: who can enter IMPACT, and which mutations it excludes",https://clinicaltrials.gov/study/NCT07160634,screenshots/S30.png
 S31,"ClinicalTrials.gov NCT07160634: the SGT-003 transgene, a human 5-repeat microdystrophin",https://clinicaltrials.gov/study/NCT07160634,screenshots/S31.png
 S32,ClinicalTrials.gov NCT07160634: the primary and secondary endpoints of IMPACT,https://clinicaltrials.gov/study/NCT07160634,screenshots/S32.png
 S33,SLDB ICNMD poster 2026: SGT-003 overview and the microdystrophin transgene,https://www.solidbio.com/wp-content/uploads/ICNMD_BC_June2026.pdf,screenshots/S33.png
 S34,SLDB ICNMD poster 2026: nNOS activity and beta-sarcoglycan in muscle fibers,https://www.solidbio.com/wp-content/uploads/ICNMD_BC_June2026.pdf,screenshots/S34.png
+S35,ClinicalTrials.gov NCT07160634: how the exclusion by exon changed on 5 Dec 2025,https://clinicaltrials.gov/study/NCT07160634?tab=history&a=2&b=3,screenshots/S35.png
+S36,"SLDB 8-K, 3 Nov 2025: the immune-mediated myositis case",https://www.sec.gov/Archives/edgar/data/1707502/000119312525262795/d87050d8k.htm,screenshots/S36.png
+S37,"SLDB release, 6 Mar 2026: how the price of the private placement was set",https://investors.solidbio.com/news-releases/news-release-details/solid-biosciences-announces-oversubscribed-240-million-private,screenshots/S37.png
+S38,"SLDB ICNMD poster 2026: the design of INSPIRE, with protein as the primary efficacy endpoint",https://www.solidbio.com/wp-content/uploads/ICNMD_BC_June2026.pdf,screenshots/S38.png
 T01,"SLDB CEO, Jefferies, 16 Nov 2026: 53 for safety, about 12 with one-year function",https://stockanalysis.com/stocks/sldb/transcripts/801019-jefferies-global-healthcare-conference/,screenshots/T01.png
 T02,"SLDB CEO, Jefferies: about 30 at one year by year-end; data cut 5–6 months earlier",https://stockanalysis.com/stocks/sldb/transcripts/801019-jefferies-global-healthcare-conference/,screenshots/T02.png
 T03,"SLDB CEO, Jefferies: three scenarios",https://stockanalysis.com/stocks/sldb/transcripts/801019-jefferies-global-healthcare-conference/,screenshots/T03.png
 T04,"SLDB CEO, Jefferies: functional endpoints",https://stockanalysis.com/stocks/sldb/transcripts/801019-jefferies-global-healthcare-conference/,screenshots/T04.png
-T05,"SLDB CEO, Jefferies: what FDA wants, in his account",https://stockanalysis.com/stocks/sldb/transcripts/801019-jefferies-global-healthcare-conference/,screenshots/T05.png
+T05,"SLDB CEO, Jefferies: what the CEO says FDA wants",https://stockanalysis.com/stocks/sldb/transcripts/801019-jefferies-global-healthcare-conference/,screenshots/T05.png
 T06,"SLDB CEO, Jefferies: process runs done, filing by mid-2027 if all goes well",https://stockanalysis.com/stocks/sldb/transcripts/801019-jefferies-global-healthcare-conference/,screenshots/T06.png
 T07,"SLDB CEO, Jefferies: Phase 3 enrollment time",https://stockanalysis.com/stocks/sldb/transcripts/801019-jefferies-global-healthcare-conference/,screenshots/T07.png
 T08,"SLDB CEO, Cantor, Sept 2026: 3–4 more boys on commercial material",https://stockanalysis.com/stocks/sldb/transcripts/744859-12th-annual-cantor-fitzgerald-global-healthcare-conference/,screenshots/T08.png
